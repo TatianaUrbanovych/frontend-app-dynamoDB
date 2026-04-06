@@ -1,6 +1,6 @@
 # User Management CRUD Application
 
-A modern, full-stack user management app built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Query, and AWS (API Gateway + Lambda + DynamoDB). This app demonstrates best practices for scalable, maintainable, and beautiful CRUD applications.
+A modern, full-stack user management app built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Query, and AWS (API Gateway + Lambda + DynamoDB). This app demonstrates best practices for scalable, maintainable, and beautiful CRUD applications. The project is a slightly modified version of the app supplied by the https://www.udemy.com/course/react-tutorial-and-projects-course/ course John Smilga.
 
 ---
 
@@ -83,22 +83,18 @@ front-end/
 ### **Data Flow**
 
 1. **Fetching Users:**
-
    - `useUsers` hook uses React Query's `useQuery` to fetch all users from `/users`.
    - Data is cached and automatically refreshed after mutations.
 
 2. **Creating Users:**
-
    - `UserForm` uses `useUsers().createUser` (React Query mutation).
    - On success, the user list is invalidated and refetched.
 
 3. **Editing Users:**
-
    - Clicking "Edit" opens `EditUserModal`, which fetches the latest user data from `/users/:id`.
    - On submit, `useUsers().updateUser` is called, and the list is refreshed.
 
 4. **Deleting Users:**
-
    - Clicking "Delete" opens a confirmation modal.
    - On confirm, `useUsers().deleteUser` is called, and the list is refreshed.
 
