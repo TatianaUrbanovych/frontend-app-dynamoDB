@@ -1,6 +1,6 @@
 # User Management CRUD Application
 
-A modern, full-stack user management app built with Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Query, and AWS (API Gateway + Lambda + DynamoDB). This app demonstrates best practices for scalable, maintainable, and beautiful CRUD applications. The project is a slightly modified version of the app supplied by the https://www.udemy.com/course/react-tutorial-and-projects-course/ course John Smilga.
+A modern, full-stack user management app built with Next.js, JavaScript, Tailwind CSS, shadcn/ui, React Query, and AWS (API Gateway + Lambda + DynamoDB). This app demonstrates best practices for scalable, maintainable, and beautiful CRUD applications. The project is a slightly modified version of the app supplied by the https://www.udemy.com/course/react-tutorial-and-projects-course/ course John Smilga.
 
 ---
 
@@ -14,7 +14,7 @@ A modern, full-stack user management app built with Next.js, TypeScript, Tailwin
 - **Modern UI:** Built with shadcn/ui and Tailwind CSS for a beautiful, accessible interface.
 - **Responsive Design:** Works perfectly on desktop and mobile.
 - **Real-time Updates:** User list auto-refreshes after any change.
-- **Type Safety:** End-to-end TypeScript for robust development.
+- **Type Safety:** End-to-end JavaScript with clean, maintainable code.
 - **API Integration:** Connects to a real AWS backend (API Gateway + Lambda + DynamoDB).
 - **State Management:** Powered by React Query for caching, loading, and error handling.
 
@@ -26,8 +26,8 @@ A modern, full-stack user management app built with Next.js, TypeScript, Tailwin
 
 - **Next.js 15 (App Router):**  
   The React framework for server-side rendering, routing, and full-stack capabilities.
-- **TypeScript:**  
-  Provides static typing for safer, more maintainable code.
+- **JavaScript (with JSDoc):**  
+  Dynamic, flexible code with optional documentation comments for IDE support.
 - **Tailwind CSS:**  
   Utility-first CSS for rapid, consistent, and responsive UI development.
 - **shadcn/ui:**  
@@ -57,20 +57,20 @@ A modern, full-stack user management app built with Next.js, TypeScript, Tailwin
 ```
 front-end/
 ├── app/
-│   ├── layout.tsx                # App-wide layout and providers
-│   └── page.tsx                  # Main application page
+│   ├── layout.js                 # App-wide layout and providers
+│   └── page.js                   # Main application page
 ├── components/
 │   ├── ui/                       # shadcn/ui components (Button, Card, Dialog, etc.)
-│   ├── UserCRUD.tsx              # Main CRUD wrapper with context
-│   ├── UserForm.tsx              # Form for creating users
-│   ├── UserList.tsx              # Table for displaying users, edit/delete actions
-│   ├── EditUserModal.tsx         # Modal dialog for editing users
-│   └── ReactQueryProvider.tsx    # Client-side provider for React Query
+│   ├── UserCRUD.jsx              # Main CRUD wrapper with context
+│   ├── UserForm.jsx              # Form for creating users
+│   ├── UserList.jsx              # Table for displaying users, edit/delete actions
+│   ├── EditUserModal.jsx         # Modal dialog for editing users
+│   └── ReactQueryProvider.jsx    # Client-side provider for React Query
 ├── hooks/
-│   └── useUsers.ts               # Custom hook using React Query for all user operations
+│   └── useUsers.js               # Custom hook using React Query for all user operations
 ├── lib/
-│   ├── api.ts                    # API service (axios) for all backend calls
-│   └── types.ts                  # TypeScript interfaces for User, API responses, etc.
+│   ├── api.js                    # API service (axios) for all backend calls
+│   └── types.js                  # JavaScript documentation for types
 ├── public/                       # Static assets (icons, images)
 ├── package.json                  # Project dependencies and scripts
 └── README.md                     # This file
@@ -191,7 +191,7 @@ front-end/
 ## Development & Extensibility
 
 - **Add new features** by extending the API, hooks, and UI components.
-- **TypeScript** ensures all changes are type-safe.
+- **JavaScript** provides flexibility while maintaining clean code practices.
 - **React Query** makes it easy to add optimistic updates, pagination, or infinite loading.
 - **shadcn/ui** allows you to easily add more dialogs, toasts, or custom UI.
 

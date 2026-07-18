@@ -5,9 +5,7 @@ import { UserForm } from './UserForm'
 import { UserList } from './UserList'
 
 // Create a context for sharing user state
-const UserContext = createContext<{
-  refreshUsers: () => void
-} | null>(null)
+const UserContext = createContext(null)
 
 export const useUserContext = () => {
   const context = useContext(UserContext)
